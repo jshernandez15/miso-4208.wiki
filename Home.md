@@ -7,7 +7,7 @@
 
 ## Bitácora
 
-La bitácora puede ser revisada [aquí](https://docs.google.com/document/d/1sq0wvFXXBl_CThcr-DAbBpHbU0y8ACty-7Y8L6ykTEg/edit?usp=sharing)
+La bitácora puede ser revisada <a href="https://docs.google.com/document/d/1sq0wvFXXBl_CThcr-DAbBpHbU0y8ACty-7Y8L6ykTEg/edit?usp=sharing" target="_blank">aquí</a>
 
 ## Proyectos
 
