@@ -7,6 +7,9 @@
 
 La bitácora puede ser revisada [aquí](https://docs.google.com/document/d/1sq0wvFXXBl_CThcr-DAbBpHbU0y8ACty-7Y8L6ykTEg/edit?usp=sharing)
 
+## Plan de Pruebas
+https://goo.gl/EQ5TgC
+
 ## Proyectos
 
 Los proyectos a usar durante el transcurso de la materia son
