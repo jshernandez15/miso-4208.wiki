@@ -4,7 +4,7 @@
 - Juan Hernández (js.hernandez15@uniandes.edu.co)
 
 ## Bitácora
-La bitácora puede ser revisada [aquí](https://docs.google.com/document/d/1Xvw0dWz62CFEj5FbVtKXFhB5HJVRSkPuJK_Jf5PgAg8/edit?usp=sharing)
+La bitácora puede ser revisada [aquí](https://docs.google.com/document/d/1Xvw0dWz62CFEj5FbVtKXFhB5HJVRSkPuJK_Jf5PgAg8/edit)
 
 ## Plan de Pruebas
 La documentación de estrategia y plan de pruebas puede encontrarse [acá](https://goo.gl/EQ5TgC)
