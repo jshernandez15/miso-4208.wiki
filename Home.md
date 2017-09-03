@@ -4,11 +4,13 @@
 - Juan Hernández (js.hernandez15@uniandes.edu.co)
 
 ## Bitácora
-
 La bitácora puede ser revisada [aquí](https://docs.google.com/document/d/1sq0wvFXXBl_CThcr-DAbBpHbU0y8ACty-7Y8L6ykTEg/edit?usp=sharing)
 
 ## Plan de Pruebas
-https://goo.gl/EQ5TgC
+La documentación de estrategia y plan de pruebas puede encontrarse [acá](https://goo.gl/EQ5TgC)
+
+## Backlog de actividades
+El backlog de actividades por sprint puede encontrarse [aquí](https://trello.com/b/9mror9sE/backlog)
 
 ## Proyectos
 
